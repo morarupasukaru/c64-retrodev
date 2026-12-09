@@ -37,8 +37,7 @@ Compilation of resources & docs about a retro-development with commodore 64
   * [c64 wiki](https://www.c64-wiki.com/wiki/Main_Page) - general c64 wiki
   * [Memory in Basic of C64](https://www.c64-wiki.com/wiki/Memory_(BASIC)#String_Variables)
 * tools for modern OS
-  * IDE: [C64Studio](https://endurion.itch.io/c64studio), [CBM prg Studio](https://www.ajordison.co.uk/), [C64 IDE](https://gopherbrokesoftware.com/)
-    or [C64 in Visual StudioCode](https://retrogamecoders.com/c64-visual-studio-code/)
+  * IDE: [C64Studio](https://endurion.itch.io/c64studio), [CBM prg Studio](https://www.ajordison.co.uk/), [C64 IDE](https://gopherbrokesoftware.com/), [C64 in Visual StudioCode](https://retrogamecoders.com/c64-visual-studio-code/), [C64 Visual Assembler Studio](https://www.c64va.pro/), [X64 IDE](https://mmethodz.itch.io/x64-ide)
   * PETSCII: [PETSCII Editor](https://petscii.krissz.hu/), [Petmate - C64 PETSCII editor](https://nurpax.github.io/petmate/)
   * image editor: [ALBERT](https://www.albertpixels.com/), [Ditheridoo](https://github.com/fieserWolF/ditheridoo)
   * sprite editor: [SpritePad C64 Pro](https://subchristsoftware.itch.io/spritepad-c64-pro)
